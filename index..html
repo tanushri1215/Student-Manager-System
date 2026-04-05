@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="studentClass.js"></script>
+</head>
+<body>
+
+<div class="container">
+    <h1>🎓 Student Management System</h1>
+
+    <!-- Form -->
+    <div class="form">
+        <input type="number" id="id" placeholder="ID">
+        <input type="text" id="name" placeholder="Name">
+        <input type="number" id="marks" placeholder="Marks">
+        <button onclick="addStudent()">Add Student</button>
+    </div>
+
+    <!-- Search -->
+    <input type="text" id="search" placeholder="🔍 Search..." onkeyup="displayStudents()">
+
+    <!-- Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Marks</th>
+                <th>Performance</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="tableBody"></tbody>
+    </table>
+    <button class="avg-btn" onclick="calculateAverage()">Calculate Average</button>
+
+<p id="avgResult" class="avg-text"></p>
+</div>
+
+<script src="studentClass.js"></script>
+<button onclick="findTopper()">Find Topper</button>
+<p id="topperResult"></p>
+<script src="studentClass.js"></script>
+
+</body>
+</html>
